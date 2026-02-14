@@ -30,7 +30,7 @@ const printMessage = (message, stack) => {
     return message;
   }
 }
-
+//this is a test
 
 const logger = winston.createLogger({
   level: 'info',
@@ -1069,7 +1069,7 @@ app.get('/firstrun', (req, res) => {
     res.render('firstrun-complete', {
       authUser: req.session.userId,
       title: 'Complete',
-      message: 'Setting up of MeetKettle has already been completed. Please proceed.',
+      message: 'Setting up of SCI Conference Rooms has already been completed. Please proceed.',
       completeAlready: true,
     });
   } else {
@@ -1112,7 +1112,7 @@ app.post('/firstrun',
       res.render('firstrun-complete', {
         authUser: req.session.userId,
         title: 'Complete',
-        message: 'Setting up of MeetKettle has already been completed. Please proceed.',
+        message: 'Setting up of SCI Conference Rooms has already been completed. Please proceed.',
         completeAlready: true,
       });
     } else {
@@ -1194,7 +1194,7 @@ app.post('/firstrun',
             res.render('firstrun-complete', {
               authUser: req.session.userId,
               title: 'Success',
-              message: 'Setting up of MeetKettle has been completed',
+              message: 'Setting up of SCI Conference Rooms has been completed',
               user: req.body.user,
               role: 'Super-Admin',
             });
